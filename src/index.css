@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; }
+
+/* Leaflet overrides for dark theme */
+.leaflet-container { background: #1e293b !important; }
+.leaflet-tile { filter: brightness(0.85) saturate(0.9); }
+.leaflet-control-attribution { background: rgba(15,23,42,0.8) !important; color: #94a3b8 !important; }
+.leaflet-control-attribution a { color: #60a5fa !important; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #1e293b; color: #f8fafc; border: 1px solid #334155; }
+
+/* QR scanner styles */
+#qr-scanner-container { background: transparent; }
+#qr-scanner-container video { border-radius: 8px; }
+#qr-scanner-container .html5-qrcode-element { background: #1e293b !important; color: #94a3b8 !important; }
+

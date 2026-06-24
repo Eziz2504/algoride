@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL -w \"\\\\nHTTP_STATUS:%{http_code}\" \"https://bank.testnet.algorand.network/?account=WS6RJLMAEBQ3CAHLH3GRZFD3HMEUUG4QFXGVJUSCKGCVWAVYTHUJSMAS7I\")",
+      "Bash(curl -sL -w '\\\\nHTTP_STATUS:%{http_code}' -X POST -H 'Content-Type: application/json' -d '{\"account\":\"WS6RJLMAEBQ3CAHLH3GRZFD3HMEUUG4QFXGVJUSCKGCVWAVYTHUJSMAS7I\"}' https://bank.testnet.algorand.network/)",
+      "Bash(algokit dispenser *)"
+    ]
+  }
+}
